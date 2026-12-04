@@ -1,0 +1,9 @@
+respondent_id,age,breakfast_days,consent
+S001,21,5,yes
+S002,23,7,yes
+S003,20,8,yes
+S004,,3,yes
+S002,25,2,yes
+S006,19,0,no
+S007,22,4,unknown
+S008,24,,yes

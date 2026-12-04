@@ -1,0 +1,1 @@
+{"unique_key":"respondent_id","fields":{"respondent_id":{"required":true},"age":{"type":"integer","min":18,"max":120,"required":true},"breakfast_days":{"type":"integer","min":0,"max":7,"required":false},"consent":{"choices":["yes","no"],"required":true}}}
